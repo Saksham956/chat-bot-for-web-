@@ -1,0 +1,44 @@
+# Core FastAPI and web framework dependencies
+fastapi==0.115.14
+uvicorn==0.35.0
+python-multipart==0.0.20
+httpx==0.28.1
+pydantic==2.11.7
+
+# Environment and configuration
+python-dotenv==1.1.1
+
+# LangChain core packages
+langchain==0.3.26
+langchain-openai==0.3.27
+langchain-core==0.3.67
+langchain-community==0.3.27
+
+# Web search functionality
+tavily-python==0.7.9
+
+# Document processing and loaders
+pypdf==4.0.1
+unstructured==0.11.8
+python-docx==1.1.2
+openpyxl==3.1.5
+pandas==2.2.3
+python-magic==0.4.27
+python-magic-bin==0.4.14
+
+# Vector database and embeddings
+chromadb==0.5.23
+tiktoken==0.8.0
+
+# Additional utilities
+aiofiles==24.1.0
+Pillow==11.0.0
+lxml==5.3.0
+beautifulsoup4==4.12.3
+markdown==3.7
+jq==1.8.1
+
+# Optional: For better performance and additional features
+numpy==2.1.3
+scipy==1.14.1
+
